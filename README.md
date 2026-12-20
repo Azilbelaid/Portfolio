@@ -1,12 +1,14 @@
-# 🔐 Portfolio – Belaid AZIL
+# Portfolio – Belaid AZIL
 
-Portfolio personnel de **Belaid AZIL**, étudiant en L3 Informatique à l'Université de Caen Normandie.  
+Portfolio personnel de **Belaid AZIL**, étudiant en M1 Algorithmes et Systèmes Intelligents à l'Université de Caen Normandie.
+
+Je cherche un **stage de 3 à 4 mois en IA et data science**, à partir de mai 2027.
 
 ---
 
 ## 🚀 Voir le site
 
-👉 **[belaid-azil.github.io/portfolio](https://azilbelaid.github.io/Portfolio)**
+👉 **[azilbelaid.github.io/Portfolio](https://azilbelaid.github.io/Portfolio)**
 
 ---
 
@@ -16,6 +18,7 @@ Portfolio personnel de **Belaid AZIL**, étudiant en L3 Informatique à l'Univer
 portfolio/
 ├── index.html              # Page principale
 ├── README.md               # Ce fichier
+├── cv_belaid_azil.pdf      # CV à télécharger
 └── assets/
     ├── css/
     │   └── style.css       # Tous les styles
@@ -31,6 +34,7 @@ portfolio/
 
 - **HTML5** / **CSS3** (animations, variables CSS, grid, flexbox)
 - **JavaScript** vanilla (scroll reveal, compteurs, menu hamburger)
+- Style clair et sobre, accent bleu marine
 - Polices : Playfair Display, DM Sans, Fira Code, Orbitron
 
 ---
