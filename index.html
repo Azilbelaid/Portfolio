@@ -98,11 +98,11 @@
       <div class="stat-counter-label">Licences obtenues</div>
     </div>
     <div class="stat-counter-item">
-      <div class="stat-counter-num" data-target="10">0</div>
+      <div class="stat-counter-num" data-target="12">0</div>
       <div class="stat-counter-label">Projets réalisés</div>
     </div>
     <div class="stat-counter-item">
-      <div class="stat-counter-num" data-target="4">0</div>
+      <div class="stat-counter-num" data-target="6">0</div>
       <div class="stat-counter-label">Projets IA</div>
     </div>
     <div class="stat-counter-item">
@@ -127,8 +127,9 @@
       </p>
       <p>
         Je transforme des problèmes concrets en solutions IA : <span class="highlight">planification</span> et contraintes (Blocks World),
-        <span class="highlight">algorithme génétique</span> (CoreWar), et une application qui lit les bons de livraison avec l'IA (Bon Express).
-        Je travaille en <span class="highlight">Python</span>, avec pandas, scikit-learn, PyTorch et TensorFlow.
+        <span class="highlight">algorithme génétique</span> (CoreWar), une application qui lit les bons de livraison avec l'IA (Bon Express),
+        et un assistant de service client en <span class="highlight">NLP</span> et <span class="highlight">RAG</span> (tri des messages avec CamemBERT, réponses avec un LLM local).
+        Je travaille en <span class="highlight">Python</span>, avec pandas, scikit-learn, PyTorch, TensorFlow et Hugging Face.
       </p>
       <p>
         Je cherche un <span class="highlight">stage de 3 à 4 mois en IA et data science</span>, à partir de mai 2027.
@@ -233,6 +234,28 @@
 <section id="projects" style="max-width:1200px;margin:0 auto;">
   <h2 class="section-title reveal"><span class="num">03.</span> Projets</h2>
   <div class="projects-grid reveal">
+    <div class="project-card">
+      <div class="project-top">
+        <div class="project-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5 8 5.961 14.154 3.5 8.186 1.113zM15 4.239l-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923l6.5 2.6zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464L7.443.184z"/></svg></div>
+        <div class="project-links"><a href="https://github.com/Azilbelaid/tri-tickets" target="_blank" class="btn-github">Voir sur GitHub</a></div>
+      </div>
+      <div class="project-name">Tri automatique des messages clients – NLP</div>
+      <div class="project-desc">Lit un message client en français et trouve sa <strong>catégorie</strong>, l'<strong>humeur</strong> du client et le service à qui l'envoyer. CamemBERT adapté à la tâche (fine-tuning) : <strong>80 %</strong> sur la catégorie et <strong>83 %</strong> sur l'humeur, contre 70 % et 40 % pour un modèle simple TF-IDF. Démo Streamlit.</div>
+      <div class="project-tech">
+        <span class="tech-tag">Python</span><span class="tech-tag">PyTorch</span><span class="tech-tag">Hugging Face</span><span class="tech-tag">CamemBERT</span><span class="tech-tag">scikit-learn</span><span class="tech-tag">Streamlit</span>
+      </div>
+    </div>
+    <div class="project-card">
+      <div class="project-top">
+        <div class="project-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5 8 5.961 14.154 3.5 8.186 1.113zM15 4.239l-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923l6.5 2.6zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464L7.443.184z"/></svg></div>
+        <div class="project-links"><a href="https://github.com/Azilbelaid/rag-assistant" target="_blank" class="btn-github">Voir sur GitHub</a></div>
+      </div>
+      <div class="project-name">Assistant pour service client – RAG</div>
+      <div class="project-desc">Assistant pour les conseillers d'un opérateur fictif : il retrouve les bonnes réponses et documents (<strong>46 questions sur 52</strong>), puis un LLM local (Qwen3) rédige un brouillon que le conseiller valide. <strong>Droits d'accès par rôle</strong> : aucune fuite sur les questions pièges. Écrans client et conseiller.</div>
+      <div class="project-tech">
+        <span class="tech-tag">Python</span><span class="tech-tag">RAG</span><span class="tech-tag">Qwen3</span><span class="tech-tag">Embeddings</span><span class="tech-tag">llama.cpp</span><span class="tech-tag">Streamlit</span>
+      </div>
+    </div>
     <div class="project-card">
       <div class="project-top">
         <div class="project-icon"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16"><path d="M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5 8 5.961 14.154 3.5 8.186 1.113zM15 4.239l-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923l6.5 2.6zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464L7.443.184z"/></svg></div>
@@ -401,7 +424,7 @@
         <div class="skill-category">Deep Learning</div>
       </div>
       <div class="skill-items">
-        <span class="skill-tag">PyTorch</span><span class="skill-tag">TensorFlow</span><span class="skill-tag">CNN</span>
+        <span class="skill-tag">PyTorch</span><span class="skill-tag">TensorFlow</span><span class="skill-tag">CNN</span><span class="skill-tag">Hugging Face Transformers</span>
       </div>
     </div>
     <div class="skill-card">
@@ -410,7 +433,7 @@
         <div class="skill-category">Intelligence Artificielle</div>
       </div>
       <div class="skill-items">
-        <span class="skill-tag">LLM</span><span class="skill-tag">Algorithmes génétiques</span><span class="skill-tag">Planification</span><span class="skill-tag">CSP</span><span class="skill-tag">Data Mining</span>
+        <span class="skill-tag">NLP</span><span class="skill-tag">LLM</span><span class="skill-tag">RAG</span><span class="skill-tag">Algorithmes génétiques</span><span class="skill-tag">Planification</span><span class="skill-tag">CSP</span><span class="skill-tag">Data Mining</span>
       </div>
     </div>
     <div class="skill-card">
@@ -428,7 +451,7 @@
         <div class="skill-category">Développement</div>
       </div>
       <div class="skill-items">
-        <span class="skill-tag">POO</span><span class="skill-tag">Design Patterns</span><span class="skill-tag">Web &amp; mobile</span><span class="skill-tag">Git / GitHub</span>
+        <span class="skill-tag">POO</span><span class="skill-tag">Design Patterns</span><span class="skill-tag">Web &amp; mobile</span><span class="skill-tag">Git / GitHub</span><span class="skill-tag">Streamlit</span>
       </div>
     </div>
     <div class="skill-card">
